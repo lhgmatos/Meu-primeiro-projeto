@@ -5,7 +5,7 @@ Este é um projeto de exemplo, criado para aprender como o GitHub funciona.
 ## O que tem aqui
 
 - `index.html` — uma página simples que diz "Olá, GitHub!". É só abrir esse arquivo no navegador para ver o resultado.
-- `painel-b3.html` — tabela com o fluxo diário da B3 por categoria de investidor (estrangeiro, institucional, pessoa física, instituição financeira e outros), o acumulado no mês e no ano, e o histórico recente. Atualizada de segunda a sexta, junto com o resumo diário.
+- `painel-b3.html` — tabela com o fluxo diário da B3 por categoria de investidor (estrangeiro, institucional, pessoa física, instituição financeira e outros), o acumulado no mês e no ano, o histórico recente e uma seção de mercado futuro com a posição do estrangeiro em dólar e índice futuro (última compilação pública disponível). Atualizada de segunda a sexta, junto com o resumo diário.
 
 ## Conceitos básicos
 
